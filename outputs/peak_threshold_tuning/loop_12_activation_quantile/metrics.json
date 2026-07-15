@@ -1,0 +1,512 @@
+{
+  "loop_id": 12,
+  "problem": "red rise interval starts too close to the cycle median and is too broad",
+  "hypothesis": "raise only the cycle activation quantile while holding baseline, prominence, spacing, hysteresis, and duplicate guard fixed",
+  "parameter_change": {
+    "name": "activation_quantile",
+    "before": 0.5,
+    "after": 0.7,
+    "dimension": "dimensionless within-cycle quantile",
+    "other_peak_parameters_changed": false
+  },
+  "audit": {
+    "video": "IMG_4450.MOV",
+    "fps": 30.0,
+    "frames": 5267,
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 175.56666666666666,
+    "max_csv_time_error_s": 1.4210854715202004e-14,
+    "tracking_input_fingerprint": "5f5f9ac15e0b9d395de974b2710dafba041d776f0dd8ecc8cdc6d44d16c51a03",
+    "peak_inputs_reusable": true,
+    "full_tracking_recomputation_required": false
+  },
+  "before": {
+    "config": {
+      "baseline_quantile": 0.5,
+      "loop_baseline_activation_quantile": 0.5,
+      "activation_quantile": 0.5,
+      "prominence_scale_quantile_low": 0.1,
+      "prominence_scale_quantile_high": 0.9,
+      "min_prominence_normalized": 0.2,
+      "prominence_window_cycle_fraction": 0.75,
+      "min_peak_distance_cycle_fraction": 0.3,
+      "hysteresis_release_ratio": 0.5,
+      "duplicate_guard_s": 0.1
+    },
+    "summary": {
+      "valid_analysis_frames": 5267,
+      "candidate_count": 74,
+      "peak_count": 51,
+      "complete_cycle_count": 51,
+      "peaks_per_complete_cycle": 1.0,
+      "red_peak_frames": 1558,
+      "red_peak_rate": 0.2958040630339852,
+      "steady_cycle_count": 48,
+      "valid_steady_cycle_count": 38,
+      "steady_cycle_peak_miss_count": 0,
+      "steady_cycle_multiple_peak_count": 0,
+      "transition_cycle_peak_miss_count": 0,
+      "partial_cycle_peak_count": 0,
+      "steady_cycle_red_rate_over_50_count": 0,
+      "steady_cycle_red_rate_max": 0.4117647058823529,
+      "peak_local_max_error_frames_max": 0,
+      "red_frames_not_above_baseline_count": 4,
+      "peak_on_duplicate_guard_count": 0,
+      "candidate_on_duplicate_guard_count": 0,
+      "red_on_duplicate_guard_count": 0,
+      "selected_peak_min_distance_cycle_fraction_observed": 0.7777777777777778,
+      "event_confirmation_lookahead_s_median": 0.43333333333333335,
+      "event_confirmation_lookahead_s_max": 1.0666666666666667,
+      "rise_to_peak_lookahead_s_max": 1.76666666666668
+    },
+    "by_regime": {
+      "overall": {
+        "valid_analysis_frames": 5267,
+        "peak_count": 51,
+        "complete_cycle_count": 51,
+        "peaks_per_complete_cycle": 1.0,
+        "cycles_with_no_peak": 0,
+        "cycles_with_multiple_peaks": 0,
+        "red_peak_frames": 1558,
+        "red_peak_rate": 0.2958040630339852,
+        "red_run_count": 51,
+        "red_run_duration_s_mean": 1.0183006535947714,
+        "red_run_duration_s_median": 1.3333333333333333,
+        "red_run_duration_s_p95": 1.7833333333333334,
+        "red_run_duration_s_max": 1.8,
+        "cycle_red_rate_median": 0.3333333333333333,
+        "cycle_red_rate_max": 0.4117647058823529
+      },
+      "slow": {
+        "valid_analysis_frames": 4785,
+        "peak_count": 34,
+        "complete_cycle_count": 34,
+        "peaks_per_complete_cycle": 1.0,
+        "cycles_with_no_peak": 0,
+        "cycles_with_multiple_peaks": 0,
+        "red_peak_frames": 1403,
+        "red_peak_rate": 0.2932079414838036,
+        "red_run_count": 34,
+        "red_run_duration_s_mean": 1.3754901960784314,
+        "red_run_duration_s_median": 1.4833333333333334,
+        "red_run_duration_s_p95": 1.8,
+        "red_run_duration_s_max": 1.8,
+        "cycle_red_rate_median": 0.3131269632181579,
+        "cycle_red_rate_max": 0.3829787234042553
+      },
+      "fast": {
+        "valid_analysis_frames": 250,
+        "peak_count": 14,
+        "complete_cycle_count": 14,
+        "peaks_per_complete_cycle": 1.0,
+        "cycles_with_no_peak": 0,
+        "cycles_with_multiple_peaks": 0,
+        "red_peak_frames": 91,
+        "red_peak_rate": 0.364,
+        "red_run_count": 14,
+        "red_run_duration_s_mean": 0.21666666666666667,
+        "red_run_duration_s_median": 0.21666666666666667,
+        "red_run_duration_s_p95": 0.23333333333333334,
+        "red_run_duration_s_max": 0.23333333333333334,
+        "cycle_red_rate_median": 0.3508771929824561,
+        "cycle_red_rate_max": 0.4117647058823529
+      },
+      "transition": {
+        "valid_analysis_frames": 225,
+        "peak_count": 3,
+        "complete_cycle_count": 3,
+        "peaks_per_complete_cycle": 1.0,
+        "cycles_with_no_peak": 0,
+        "cycles_with_multiple_peaks": 0,
+        "red_peak_frames": 64,
+        "red_peak_rate": 0.28444444444444444,
+        "red_run_count": 3,
+        "red_run_duration_s_mean": 0.711111111111111,
+        "red_run_duration_s_median": 0.5,
+        "red_run_duration_s_p95": 1.43,
+        "red_run_duration_s_max": 1.5333333333333334,
+        "cycle_red_rate_median": 0.22388059701492538,
+        "cycle_red_rate_max": 0.3382352941176471
+      },
+      "partial": {
+        "valid_analysis_frames": 7,
+        "peak_count": 0,
+        "complete_cycle_count": 0,
+        "peaks_per_complete_cycle": null,
+        "cycles_with_no_peak": 0,
+        "cycles_with_multiple_peaks": 0,
+        "red_peak_frames": 0,
+        "red_peak_rate": 0.0,
+        "red_run_count": 0,
+        "red_run_duration_s_mean": 0.0,
+        "red_run_duration_s_median": 0.0,
+        "red_run_duration_s_p95": 0.0,
+        "red_run_duration_s_max": 0.0,
+        "cycle_red_rate_median": null,
+        "cycle_red_rate_max": null
+      }
+    },
+    "completion_checks": {
+      "all_complete_cycles_have_one_peak": true,
+      "all_steady_cycles_have_one_peak": true,
+      "transition_cycles_evaluated": true,
+      "no_partial_cycle_false_miss": true,
+      "steady_cycle_red_rate_at_most_50pct": true,
+      "peaks_are_local_maxima": true,
+      "red_frames_are_above_baseline": false,
+      "duplicate_guard_has_no_candidate_peak_or_red": true,
+      "selected_peak_spacing_meets_cycle_fraction": true
+    },
+    "all_peak_checks_pass": false,
+    "short_overlay": {
+      "frames": 356,
+      "fps": 30.0,
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 11.866666666666667,
+      "source_ranges": [
+        {
+          "label": "start_fast",
+          "start_frame": 0,
+          "end_frame": 30
+        },
+        {
+          "label": "video_25_percent",
+          "start_frame": 1379,
+          "end_frame": 1415
+        },
+        {
+          "label": "video_50_percent",
+          "start_frame": 2607,
+          "end_frame": 2669
+        },
+        {
+          "label": "video_75_percent",
+          "start_frame": 4013,
+          "end_frame": 4069
+        },
+        {
+          "label": "end_fast",
+          "start_frame": 5241,
+          "end_frame": 5266
+        },
+        {
+          "label": "deceleration_fast_drop",
+          "start_frame": 124,
+          "end_frame": 153
+        },
+        {
+          "label": "deceleration_slow_settling",
+          "start_frame": 222,
+          "end_frame": 291
+        },
+        {
+          "label": "acceleration_to_fast",
+          "start_frame": 5108,
+          "end_frame": 5149
+        }
+      ]
+    },
+    "short_overlay_file": "outputs/peak_threshold_tuning/loop_12_activation_quantile/before_short_sections.mp4"
+  },
+  "after": {
+    "config": {
+      "baseline_quantile": 0.5,
+      "loop_baseline_activation_quantile": 0.5,
+      "activation_quantile": 0.7,
+      "prominence_scale_quantile_low": 0.1,
+      "prominence_scale_quantile_high": 0.9,
+      "min_prominence_normalized": 0.2,
+      "prominence_window_cycle_fraction": 0.75,
+      "min_peak_distance_cycle_fraction": 0.3,
+      "hysteresis_release_ratio": 0.5,
+      "duplicate_guard_s": 0.1
+    },
+    "summary": {
+      "valid_analysis_frames": 5267,
+      "candidate_count": 55,
+      "peak_count": 51,
+      "complete_cycle_count": 51,
+      "peaks_per_complete_cycle": 1.0,
+      "red_peak_frames": 1234,
+      "red_peak_rate": 0.2342889690525916,
+      "steady_cycle_count": 48,
+      "valid_steady_cycle_count": 38,
+      "steady_cycle_peak_miss_count": 0,
+      "steady_cycle_multiple_peak_count": 0,
+      "transition_cycle_peak_miss_count": 0,
+      "partial_cycle_peak_count": 0,
+      "steady_cycle_red_rate_over_50_count": 0,
+      "steady_cycle_red_rate_max": 0.3591549295774648,
+      "peak_local_max_error_frames_max": 0,
+      "red_frames_not_above_baseline_count": 0,
+      "peak_on_duplicate_guard_count": 0,
+      "candidate_on_duplicate_guard_count": 0,
+      "red_on_duplicate_guard_count": 0,
+      "selected_peak_min_distance_cycle_fraction_observed": 0.7777777777777778,
+      "event_confirmation_lookahead_s_median": 0.43333333333333335,
+      "event_confirmation_lookahead_s_max": 1.0666666666666667,
+      "rise_to_peak_lookahead_s_max": 1.6666666666666714
+    },
+    "by_regime": {
+      "overall": {
+        "valid_analysis_frames": 5267,
+        "peak_count": 51,
+        "complete_cycle_count": 51,
+        "peaks_per_complete_cycle": 1.0,
+        "cycles_with_no_peak": 0,
+        "cycles_with_multiple_peaks": 0,
+        "red_peak_frames": 1234,
+        "red_peak_rate": 0.2342889690525916,
+        "red_run_count": 51,
+        "red_run_duration_s_mean": 0.8065359477124183,
+        "red_run_duration_s_median": 0.9666666666666667,
+        "red_run_duration_s_p95": 1.5333333333333334,
+        "red_run_duration_s_max": 1.7,
+        "cycle_red_rate_median": 0.2589928057553957,
+        "cycle_red_rate_max": 0.3591549295774648
+      },
+      "slow": {
+        "valid_analysis_frames": 4785,
+        "peak_count": 34,
+        "complete_cycle_count": 34,
+        "peaks_per_complete_cycle": 1.0,
+        "cycles_with_no_peak": 0,
+        "cycles_with_multiple_peaks": 0,
+        "red_peak_frames": 1102,
+        "red_peak_rate": 0.23030303030303031,
+        "red_run_count": 34,
+        "red_run_duration_s_mean": 1.0803921568627453,
+        "red_run_duration_s_median": 1.1333333333333333,
+        "red_run_duration_s_p95": 1.5783333333333331,
+        "red_run_duration_s_max": 1.7,
+        "cycle_red_rate_median": 0.24285714285714285,
+        "cycle_red_rate_max": 0.3591549295774648
+      },
+      "fast": {
+        "valid_analysis_frames": 250,
+        "peak_count": 14,
+        "complete_cycle_count": 14,
+        "peaks_per_complete_cycle": 1.0,
+        "cycles_with_no_peak": 0,
+        "cycles_with_multiple_peaks": 0,
+        "red_peak_frames": 71,
+        "red_peak_rate": 0.284,
+        "red_run_count": 14,
+        "red_run_duration_s_mean": 0.16904761904761903,
+        "red_run_duration_s_median": 0.16666666666666666,
+        "red_run_duration_s_p95": 0.2,
+        "red_run_duration_s_max": 0.2,
+        "cycle_red_rate_median": 0.2777777777777778,
+        "cycle_red_rate_max": 0.35294117647058826
+      },
+      "transition": {
+        "valid_analysis_frames": 225,
+        "peak_count": 3,
+        "complete_cycle_count": 3,
+        "peaks_per_complete_cycle": 1.0,
+        "cycles_with_no_peak": 0,
+        "cycles_with_multiple_peaks": 0,
+        "red_peak_frames": 61,
+        "red_peak_rate": 0.27111111111111114,
+        "red_run_count": 3,
+        "red_run_duration_s_mean": 0.6777777777777777,
+        "red_run_duration_s_median": 0.5,
+        "red_run_duration_s_p95": 1.3399999999999999,
+        "red_run_duration_s_max": 1.4333333333333333,
+        "cycle_red_rate_median": 0.22388059701492538,
+        "cycle_red_rate_max": 0.3161764705882353
+      },
+      "partial": {
+        "valid_analysis_frames": 7,
+        "peak_count": 0,
+        "complete_cycle_count": 0,
+        "peaks_per_complete_cycle": null,
+        "cycles_with_no_peak": 0,
+        "cycles_with_multiple_peaks": 0,
+        "red_peak_frames": 0,
+        "red_peak_rate": 0.0,
+        "red_run_count": 0,
+        "red_run_duration_s_mean": 0.0,
+        "red_run_duration_s_median": 0.0,
+        "red_run_duration_s_p95": 0.0,
+        "red_run_duration_s_max": 0.0,
+        "cycle_red_rate_median": null,
+        "cycle_red_rate_max": null
+      }
+    },
+    "completion_checks": {
+      "all_complete_cycles_have_one_peak": true,
+      "all_steady_cycles_have_one_peak": true,
+      "transition_cycles_evaluated": true,
+      "no_partial_cycle_false_miss": true,
+      "steady_cycle_red_rate_at_most_50pct": true,
+      "peaks_are_local_maxima": true,
+      "red_frames_are_above_baseline": true,
+      "duplicate_guard_has_no_candidate_peak_or_red": true,
+      "selected_peak_spacing_meets_cycle_fraction": true
+    },
+    "all_peak_checks_pass": true,
+    "short_overlay": {
+      "frames": 356,
+      "fps": 30.0,
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 11.866666666666667,
+      "source_ranges": [
+        {
+          "label": "start_fast",
+          "start_frame": 0,
+          "end_frame": 30
+        },
+        {
+          "label": "video_25_percent",
+          "start_frame": 1379,
+          "end_frame": 1415
+        },
+        {
+          "label": "video_50_percent",
+          "start_frame": 2607,
+          "end_frame": 2669
+        },
+        {
+          "label": "video_75_percent",
+          "start_frame": 4013,
+          "end_frame": 4069
+        },
+        {
+          "label": "end_fast",
+          "start_frame": 5241,
+          "end_frame": 5266
+        },
+        {
+          "label": "deceleration_fast_drop",
+          "start_frame": 124,
+          "end_frame": 153
+        },
+        {
+          "label": "deceleration_slow_settling",
+          "start_frame": 222,
+          "end_frame": 291
+        },
+        {
+          "label": "acceleration_to_fast",
+          "start_frame": 5108,
+          "end_frame": 5149
+        }
+      ]
+    },
+    "short_overlay_file": "outputs/peak_threshold_tuning/loop_12_activation_quantile/after_short_sections.mp4"
+  },
+  "comparison": {
+    "peak_count_change": 0,
+    "candidate_count_change": -19,
+    "red_peak_rate_change": -0.0615150939813936,
+    "red_peak_frames_change": -324,
+    "numerical_improvement": true
+  },
+  "visual_review": {
+    "status": "accepted_after_short_section_review",
+    "segments": [
+      {
+        "segment_id": 1,
+        "label": "start_fast",
+        "source_start_frame": 0,
+        "source_end_frame": 30,
+        "source_start_time_s": 0.0,
+        "source_end_time_s": 1.0,
+        "cycle_id": 0,
+        "cycle_regime": "fast",
+        "peak_frame": 15,
+        "peak_time_s": 0.5
+      },
+      {
+        "segment_id": 2,
+        "label": "video_25_percent",
+        "source_start_frame": 1379,
+        "source_end_frame": 1415,
+        "source_start_time_s": 45.96666666666667,
+        "source_end_time_s": 47.166666666666664,
+        "cycle_id": 16,
+        "cycle_regime": "slow",
+        "peak_frame": 1400,
+        "peak_time_s": 46.666666666666664
+      },
+      {
+        "segment_id": 3,
+        "label": "video_50_percent",
+        "source_start_frame": 2607,
+        "source_end_frame": 2669,
+        "source_start_time_s": 86.9,
+        "source_end_time_s": 88.96666666666667,
+        "cycle_id": 25,
+        "cycle_regime": "slow",
+        "peak_frame": 2654,
+        "peak_time_s": 88.46666666666667
+      },
+      {
+        "segment_id": 4,
+        "label": "video_75_percent",
+        "source_start_frame": 4013,
+        "source_end_frame": 4069,
+        "source_start_time_s": 133.76666666666668,
+        "source_end_time_s": 135.63333333333333,
+        "cycle_id": 35,
+        "cycle_regime": "slow",
+        "peak_frame": 4054,
+        "peak_time_s": 135.13333333333333
+      },
+      {
+        "segment_id": 5,
+        "label": "end_fast",
+        "source_start_frame": 5241,
+        "source_end_frame": 5266,
+        "source_start_time_s": 174.7,
+        "source_end_time_s": 175.53333333333333,
+        "cycle_id": 50,
+        "cycle_regime": "fast",
+        "peak_frame": 5258,
+        "peak_time_s": 175.26666666666668
+      },
+      {
+        "segment_id": 6,
+        "label": "deceleration_fast_drop",
+        "source_start_frame": 124,
+        "source_end_frame": 153,
+        "source_start_time_s": 4.133333333333334,
+        "source_end_time_s": 5.1,
+        "cycle_id": 7,
+        "cycle_regime": "transition",
+        "peak_frame": 138,
+        "peak_time_s": 4.6
+      },
+      {
+        "segment_id": 7,
+        "label": "deceleration_slow_settling",
+        "source_start_frame": 222,
+        "source_end_frame": 291,
+        "source_start_time_s": 7.4,
+        "source_end_time_s": 9.7,
+        "cycle_id": 8,
+        "cycle_regime": "transition",
+        "peak_frame": 276,
+        "peak_time_s": 9.2
+      },
+      {
+        "segment_id": 8,
+        "label": "acceleration_to_fast",
+        "source_start_frame": 5108,
+        "source_end_frame": 5149,
+        "source_start_time_s": 170.26666666666668,
+        "source_end_time_s": 171.63333333333333,
+        "cycle_id": 43,
+        "cycle_regime": "transition",
+        "peak_frame": 5134,
+        "peak_time_s": 171.13333333333333
+      }
+    ],
+    "review_result": "red interval shortened without peak loss; no flat/descending sustained red state"
+  },
+  "decision": "improved_and_accepted"
+}

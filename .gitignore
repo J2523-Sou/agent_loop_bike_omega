@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+cache/
+
+# Raw and generated video files (large, reproducible artifacts)
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[mM]4[vV]
+*.[aA][vV][iI]
+*.[mM][kK][vV]
+*.[wW][eE][bB][mM]
+
+# Generated frame previews (large and reproducible)
+outputs/marker_detection_preview/
+
+# Common large archives and temporary files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.tmp
+*.log
+
+# Keep the project loop log even though generic logs are ignored
+!logs/loop-log.md

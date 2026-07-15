@@ -1,0 +1,78 @@
+video_globs:
+  - "*.mp4"
+  - "*.mov"
+  - "*.m4v"
+  - "*.avi"
+analysis:
+  preview_stride: 240
+  downscale_width: 960
+  # ROI coordinates are defined on the frame resized to downscale_width.
+  bb_search_roi:
+    x_min: 480
+    x_max: 600
+    y_min: 420
+    y_max: 500
+  pedal_search_roi:
+    x_min: 350
+    x_max: 1600
+    y_min: 350
+    y_max: 1040
+thresholds:
+  red_h_low1: 0
+  red_h_high1: 12
+  red_h_low2: 170
+  red_h_high2: 180
+  red_s_min: 120
+  red_v_min: 60
+  yellow_h_low: 18
+  yellow_h_high: 45
+  yellow_s_min: 70
+  yellow_v_min: 120
+  min_bb_area: 30
+  max_bb_area: 5000
+  min_pedal_area: 20
+  max_pedal_area: 4000
+  circularity_min: 0.12
+tracking:
+  max_jump_px: 110
+  bb_interpolation_max_gap: 30
+  bb_smoothing_window: 25
+  bb_smoothing_polyorder: 2
+  interpolation_max_gap: 2
+  duplicate_pedal_step_px: 0.5
+  outlier_radius_z: 4.0
+  max_radius_step_px: 15.0
+  max_angle_step_rad: 1.0
+filtering:
+  sg_window: 7
+  sg_poly: 3
+  velocity_window_s: 0.2333333333
+cycle_analysis:
+  phase_points: 101
+  slow_max_rpm: 30
+  fast_min_rpm: 70
+  transition_omega_cv: 0.20
+  min_waveform_correlation: 0.90
+  max_waveform_nrmse: 0.10
+peak_detection:
+  # All values are dimensionless cycle fractions/quantiles or seconds.
+  baseline_quantile: 0.50
+  loop_baseline_activation_quantile: 0.50
+  activation_quantile: 0.70
+  prominence_scale_quantile_low: 0.10
+  prominence_scale_quantile_high: 0.90
+  min_prominence_normalized: 0.20
+  prominence_window_cycle_fraction: 0.75
+  min_peak_distance_cycle_fraction: 0.30
+  hysteresis_release_ratio: 0.50
+  # Loop 13: reset red onset after this much continuous decrease.
+  loop_baseline_sustained_decrease_reset_s: 0.0
+  sustained_decrease_reset_s: 0.10
+  # SG7 at 30 fps uses three frames on either side of the center sample.
+  duplicate_guard_s: 0.10
+peak_visualization:
+  history_window_s: 8.0
+  plot_lookahead_s: 0.5
+  trajectory_history_s: 6.0
+  short_clip_pre_context_s: 0.4
+  short_clip_post_context_s: 0.5

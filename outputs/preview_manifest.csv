@@ -1,0 +1,65 @@
+frame,time_s,reasons
+0,0.0,regular stride; start
+138,4.6,speed transition cycle
+216,7.2,low pedal confidence
+217,7.233333333333333,speed transition cycle
+240,8.0,regular stride
+457,15.233333333333333,verified repeated source frame
+480,16.0,regular stride
+720,24.0,regular stride
+923,30.766666666666666,verified repeated source frame
+942,31.4,long BB occlusion start
+955,31.833333333333332,long BB occlusion midpoint
+960,32.0,regular stride
+969,32.3,long BB occlusion recovery
+1051,35.03333333333333,low pedal confidence
+1083,36.1,long BB occlusion start
+1096,36.53333333333333,long BB occlusion midpoint
+1110,37.0,long BB occlusion recovery
+1186,39.53333333333333,low pedal confidence
+1200,40.0,regular stride
+1222,40.733333333333334,low BB direct confidence
+1231,41.03333333333333,minimum crank radius
+1316,43.86666666666667,25 percent
+1364,45.46666666666667,long BB occlusion start
+1377,45.9,long BB occlusion midpoint
+1387,46.233333333333334,verified repeated source frame
+1392,46.4,long BB occlusion recovery
+1440,48.0,regular stride
+1507,50.233333333333334,long BB occlusion start
+1520,50.666666666666664,long BB occlusion midpoint
+1535,51.166666666666664,long BB occlusion recovery
+1680,56.0,regular stride
+1791,59.7,long BB occlusion start
+1804,60.13333333333333,long BB occlusion midpoint
+1818,60.6,long BB occlusion recovery
+1900,63.333333333333336,verified repeated source frame
+1920,64.0,regular stride
+1933,64.43333333333334,low BB direct confidence
+2160,72.0,regular stride
+2365,78.83333333333333,verified repeated source frame
+2400,80.0,regular stride
+2633,87.76666666666667,50 percent
+2640,88.0,regular stride
+2831,94.36666666666666,verified repeated source frame
+2868,95.6,maximum crank radius
+2880,96.0,regular stride
+3120,104.0,regular stride
+3295,109.83333333333333,verified repeated source frame
+3360,112.0,regular stride
+3600,120.0,regular stride
+3763,125.43333333333334,verified repeated source frame
+3840,128.0,regular stride
+3950,131.66666666666666,75 percent
+4080,136.0,regular stride
+4168,138.93333333333334,low BB direct confidence
+4229,140.96666666666667,verified repeated source frame
+4320,144.0,regular stride
+4560,152.0,regular stride
+4693,156.43333333333334,minimum angular velocity; verified repeated source frame
+4800,160.0,regular stride
+5040,168.0,regular stride
+5103,170.1,speed transition cycle
+5152,171.73333333333332,maximum angular velocity
+5183,172.76666666666668,maximum pedal displacement
+5266,175.53333333333333,end
